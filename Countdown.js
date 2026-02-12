@@ -1,6 +1,6 @@
 let realtime;
 setInterval(() => {
-    const dayeven = new Date('feb 15 2026 00:53');
+    const dayeven = new Date('jun 15 2026 00:53');
     let time = new Date;
     realtime = dayeven - time; /*in Milli */
     let dayys = Math.floor(realtime / 1000 / 60 / 60 / 24);
